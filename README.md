@@ -25,6 +25,9 @@ In order to replace files in the game, the file's fdata and rdb metadata are nee
 
 *NOTE:* This script will attempt to use the .original files if mods are already present.
 
+### yumia_mod_find_file.py
+Works identically to `yumia_mod_find_metadata.py` (see above), except it extracts the original file instead of the metadata.  Similar to the example above, if you type in type in `A34C62FC` then it will search for and extract `0xA34C62FC.g1m`.
+
 ### yumia_mod_write_yumiamod_json.py
 Once you have all your mod files and file_metadata.json files, put them in the folder and run this script.  It will first ask you for an 8-digit hexadecimal code for a new .fdata file - for example type `88888888` to create a `0x88888888.fdata` file.  (If you type the 0x, the script will also accept the value.)  Be sure to choose a filename that isn't already in use!
 
