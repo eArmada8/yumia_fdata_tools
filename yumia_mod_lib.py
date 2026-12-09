@@ -146,7 +146,7 @@ def read_fdata_file (fdata_filename, offset):
         0xbf6b52c7: "name", 0xd7f47fb1: "efpl", 0xdbcb74a9: "oid", 0xf20de437: "texinfo", 0x1ab40ae8: "oid", 0x56efe45c: "grp",\
         0xe6a3c3bb: "oidex", 0x8e39aa37: "ktid", 0xb340861a: "mtl", 0xed410290: "kts", 0x82945a44: "lsqtree", 0xf13845ef: "sclshape",\
         0x5b2970fc: "ktf2", 0x32ac9403: "g1fpose", 0x133d2c3b: "sid", 0x2bcc0c02: "g1frani", 0x6dbd6ea6: "mit", 0x1a6300fd: "g1es",\
-        0xad57ebba: "g1t_new"}
+        0xad57ebba: "g1t"}
     with open(fdata_filename, 'rb') as f:
         f.seek(offset)
         magic = f.read(8)
